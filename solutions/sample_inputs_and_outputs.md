@@ -176,6 +176,17 @@ Avg TAT: 9.00 | Avg WT: 5.50
 
 ---
 
+## Lab 6b: Inter-Process Communication (IPC) Using Ordinary Pipes
+*File: [`lab6b_ipc_pipes.cpp`](./lab6b_ipc_pipes.cpp)*
+
+### Execution & Expected Output
+```text
+[Writer/Parent] Writing to pipe: "Hello from Parent via Ordinary Pipe!"
+[Reader/Child] Read from pipe: "Hello from Parent via Ordinary Pipe!"
+```
+
+---
+
 ## Lab 7: Page Replacement Algorithms
 *File: [`lab7_page_replacement.cpp`](./lab7_page_replacement.cpp)*
 
